@@ -1,4 +1,5 @@
 ## Requirements
+- [ ] Debian/Ubuntu server or similar
 - [ ] Git installed
 - [ ] Docker installed
 
